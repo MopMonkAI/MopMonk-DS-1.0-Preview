@@ -33,7 +33,9 @@ The selected combination improves continuous decoding rate by 4.65–5.71% over 
 | SEC-Bench Pro | **71.0%** | 62.8% |
 | CWE-bench v2 | **62.0%** | 57.6% |
 
-All results use BF16/FP32 serving with a cumulative session budget of 2,500,000 generated output tokens.
+All results use BF16/FP32 serving.
+
+All evaluations are conducted with the stock Claude Code agent harness. No security-domain-specific custom tooling, or harness modifications are applied.
 
 On ExploitGym, the most comprehensive binary exploitation benchmark covering 869 userspace, V8, and kernel targets, MopMonk achieves a 58% relative gain over its base model.
 
