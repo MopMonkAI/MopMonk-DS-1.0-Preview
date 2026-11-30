@@ -41,6 +41,10 @@ On ExploitGym, the most comprehensive binary exploitation benchmark covering 869
 
 A same-checkpoint ablation confirms that retaining BF16/FP32 precision at serving time preserves post-training gains: causally validated success drops from 49.33% to 42.67% under MXFP4/FP8 requantization.
 
+## API Access
+
+Apply for API access at [https://www.cyberdriver.ai](https://www.cyberdriver.ai).
+
 ## Citation
 
 ```bibtex
