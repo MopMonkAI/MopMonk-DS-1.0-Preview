@@ -55,6 +55,7 @@ Apply for API access at [https://www.cyberdriver.ai](https://www.cyberdriver.ai)
 ```bibtex
 @article{mopmonk2026,
   title={MopMonk-DS-1.0-Preview Technical Report: Continuous Pre-Training and Post-Training on Cyber Security Ability},
+  author={{Tophant Security Research (MopMonk AI Team)}},
   year={2026}
 }
 ```
