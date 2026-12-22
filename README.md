@@ -1,5 +1,10 @@
 # MopMonk-DS-1.0-Preview
 
+> [!NOTE]
+> **Official Attribution Update (Dec 21, 2026):**
+> **MopMonk-DS-1.0-Preview** and **MopMonk Agent** are developed and maintained by **Tophant (斗象科技)**. First introduced anonymously on Nov 27, 2026, we are now officially claiming ownership and sharing our first real-world field evaluation results below.
+> Controlled access for verified enterprises, researchers, and academic labs is available via the [Cyber Driver Program](https://www.cyberdriver.ai/).
+
 MopMonk-DS-1.0-Preview is a cybersecurity-specialized large language model built on DeepSeek V4.1 Flash, a 40-layer mixture-of-experts model. Through large-scale domain data construction and specialized post-training, it focuses on **Offensive Cyber Capabilities**, advancing the model's proficiency in deep vulnerability discovery, vulnerability analysis, and exploit development. MopMonk pushes general-purpose LLMs beyond security knowledge comprehension and vulnerability detection toward complex exploitation and autonomous security task execution.
 
 ## Training Pipeline
